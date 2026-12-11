@@ -1,0 +1,80 @@
+<!-- assets/banner.svg | ft_irc -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+  <title id="t">ft_irc — Servidor IRC en C++98</title>
+  <desc id="d">Banner oscuro con título a la izquierda y a la derecha un servidor conectado a varios clientes y una terminal con comandos IRC.</desc>
+
+  <!-- ===== Defs & estilos ===== -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#15161e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#1a1b27" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#70a5fd"/>
+    </marker>
+    <marker id="tri" markerWidth="14" markerHeight="14" refX="11" refY="6" orient="auto">
+      <path d="M0,0 L11,6 L0,12 z" fill="#15161e" stroke="#70a5fd" stroke-width="1.5"/>
+    </marker>
+    <style>
+      .title{font:700 56px/1.1 Inter,Segoe UI,Roboto,Arial,sans-serif;fill:#70a5fd}
+      .tag{font:500 20px/1.4 Inter,Segoe UI,Roboto,Arial,sans-serif;fill:#c0caf5}
+      .mono{font:600 14px/1.35 "JetBrains Mono","Fira Code",Menlo,Consolas,monospace;fill:#c0caf5}
+      .code{font:500 13px/1.35 "JetBrains Mono","Fira Code",Menlo,Consolas,monospace;fill:#c0caf5}
+      .kw{fill:#bb9af7} .ty{fill:#7aa2f7} .st{fill:#9ece6a} .cm{fill:#565f89} .pk{fill:#f7768e}
+      .panel{fill:#0b1020;stroke:#70a5fd;stroke-opacity:.35}
+      .box{fill:#111827;stroke:#7aa2f7;stroke-opacity:.7}
+      .link{stroke:#70a5fd;stroke-width:2;opacity:.85;fill:none}
+    </style>
+  </defs>
+
+  <!-- ===== Fondo ===== -->
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+
+  <!-- ===== Texto izquierdo ===== -->
+  <g transform="translate(64,112)">
+    <text class="title">ft_irc</text>
+    <text class="tag" y="48">Servidor IRC · C++98 · Sockets TCP · poll()</text>
+    <text class="tag" y="78">Canales · Operadores · Modos i/t/k/o/l · Bot Marvin</text>
+  </g>
+
+  <!-- ===== Composición derecha: topología + terminal ===== -->
+  <g transform="translate(720,44)">
+    <g>
+      <rect class="panel" x="0" y="0" width="230" height="250" rx="10"/>
+      <text class="mono" x="0" y="-8">poll() loop</text>
+      <path class="link" d="M115 125 L45 50"/>
+      <path class="link" d="M115 125 L185 50"/>
+      <path class="link" d="M115 125 L40 200"/>
+      <path class="link" d="M115 125 L190 200"/>
+      <circle cx="115" cy="125" r="34" fill="#111827" stroke="#70a5fd" stroke-width="2"/>
+      <text class="mono" x="115" y="130" text-anchor="middle" style="fill:#70a5fd">ircserv</text>
+      <circle cx="45" cy="50" r="18" fill="#bb9af7" opacity=".9"/>
+      <circle cx="185" cy="50" r="18" fill="#7aa2f7" opacity=".9"/>
+      <circle cx="40" cy="200" r="18" fill="#f7768e" opacity=".9"/>
+      <circle cx="190" cy="200" r="18" fill="#2ac3de" opacity=".9"/>
+      <text class="code" x="45" y="55" text-anchor="middle" style="fill:#15161e">A</text>
+      <text class="code" x="185" y="55" text-anchor="middle" style="fill:#15161e">B</text>
+      <text class="code" x="40" y="205" text-anchor="middle" style="fill:#15161e">C</text>
+      <text class="code" x="190" y="205" text-anchor="middle" style="fill:#15161e">M</text>
+    </g>
+    <g transform="translate(250,0)">
+      <rect class="panel" x="0" y="0" width="270" height="250" rx="10"/>
+      <text class="mono" x="0" y="-8">irssi</text>
+      <text class="code" x="14" y="32"><tspan class="cm">→</tspan> PASS ********</text>
+      <text class="code" x="14" y="54"><tspan class="cm">→</tspan> NICK alice</text>
+      <text class="code" x="14" y="76"><tspan class="pk">← 001</tspan> Welcome alice!</text>
+      <text class="code" x="14" y="98"><tspan class="cm">→</tspan> JOIN <tspan class="ty">#general</tspan></text>
+      <text class="code" x="14" y="120"><tspan class="cm">→</tspan> MODE <tspan class="ty">#general</tspan> <tspan class="kw">+it</tspan></text>
+      <text class="code" x="14" y="142"><tspan class="cm">→</tspan> PRIVMSG <tspan class="ty">#general</tspan></text>
+      <text class="code" x="34" y="164"><tspan class="st">:hola a todos!</tspan></text>
+      <text class="code" x="14" y="186"><tspan class="cm">→</tspan> INVITE bob <tspan class="ty">#general</tspan></text>
+      <text class="code" x="14" y="208"><tspan class="kw">&lt;Marvin&gt;</tspan> Life? Don't</text>
+      <text class="code" x="34" y="228">talk to me about life.</text>
+    </g>
+  </g>
+</svg>

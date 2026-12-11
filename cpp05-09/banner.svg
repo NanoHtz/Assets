@@ -1,0 +1,93 @@
+<!-- assets/banner.svg | CPP 05–09 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+  <title id="t">CPP 05–09 — Excepciones · Casts · Templates · STL</title>
+  <desc id="d">Banner oscuro con título a la izquierda y a la derecha una clase template y una representación de contenedores STL.</desc>
+
+  <!-- ===== Defs & estilos ===== -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#15161e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#1a1b27" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#70a5fd"/>
+    </marker>
+    <marker id="tri" markerWidth="14" markerHeight="14" refX="11" refY="6" orient="auto">
+      <path d="M0,0 L11,6 L0,12 z" fill="#15161e" stroke="#70a5fd" stroke-width="1.5"/>
+    </marker>
+    <style>
+      .title{font:700 56px/1.1 Inter,Segoe UI,Roboto,Arial,sans-serif;fill:#70a5fd}
+      .tag{font:500 20px/1.4 Inter,Segoe UI,Roboto,Arial,sans-serif;fill:#c0caf5}
+      .mono{font:600 14px/1.35 "JetBrains Mono","Fira Code",Menlo,Consolas,monospace;fill:#c0caf5}
+      .code{font:500 13px/1.35 "JetBrains Mono","Fira Code",Menlo,Consolas,monospace;fill:#c0caf5}
+      .kw{fill:#bb9af7} .ty{fill:#7aa2f7} .st{fill:#9ece6a} .cm{fill:#565f89} .pk{fill:#f7768e}
+      .panel{fill:#0b1020;stroke:#70a5fd;stroke-opacity:.35}
+      .box{fill:#111827;stroke:#7aa2f7;stroke-opacity:.7}
+      .link{stroke:#70a5fd;stroke-width:2;opacity:.85;fill:none}
+    </style>
+  </defs>
+
+  <!-- ===== Fondo ===== -->
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+
+  <!-- ===== Texto izquierdo ===== -->
+  <g transform="translate(64,112)">
+    <text class="title">CPP 05–09</text>
+    <text class="tag" y="48">Excepciones · Casts · Templates</text>
+    <text class="tag" y="78">STL: contenedores, iteradores y algoritmos · C++98</text>
+  </g>
+
+  <!-- ===== Composición derecha: template + STL ===== -->
+  <g transform="translate(720,44)">
+    <g>
+      <rect class="panel" x="0" y="0" width="250" height="250" rx="10"/>
+      <text class="mono" x="0" y="-8">Array.hpp</text>
+      <text class="code" x="16" y="34"><tspan class="kw">template</tspan> &lt;<tspan class="kw">typename</tspan> <tspan class="ty">T</tspan>&gt;</text>
+      <text class="code" x="16" y="56"><tspan class="kw">class</tspan> <tspan class="ty">Array</tspan> {</text>
+      <text class="code" x="32" y="78"><tspan class="ty">T</tspan>*       _data;</text>
+      <text class="code" x="32" y="100"><tspan class="ty">unsigned</tspan> _size;</text>
+      <text class="code" x="16" y="122"><tspan class="kw">public</tspan>:</text>
+      <text class="code" x="32" y="144"><tspan class="ty">T</tspan>&amp; <tspan class="kw">operator</tspan>[](<tspan class="ty">unsigned</tspan> i);</text>
+      <text class="code" x="16" y="166">};</text>
+      <text class="code" x="16" y="196"><tspan class="kw">throw</tspan> <tspan class="ty">OutOfRange</tspan>();</text>
+      <text class="code" x="16" y="218"><tspan class="kw">static_cast</tspan>&lt;<tspan class="ty">int</tspan>&gt;(x);</text>
+    </g>
+    <g transform="translate(270,0)">
+      <rect class="panel" x="0" y="0" width="250" height="250" rx="10"/>
+      <text class="mono" x="0" y="-8">STL</text>
+      <text class="mono" x="18" y="32">vector</text>
+      <rect x="18" y="40" width="26" height="22" rx="4" fill="#7aa2f7" opacity="0.61"/>
+      <rect x="48" y="40" width="26" height="22" rx="4" fill="#7aa2f7" opacity="0.66"/>
+      <rect x="78" y="40" width="26" height="22" rx="4" fill="#7aa2f7" opacity="0.72"/>
+      <rect x="108" y="40" width="26" height="22" rx="4" fill="#7aa2f7" opacity="0.78"/>
+      <rect x="138" y="40" width="26" height="22" rx="4" fill="#7aa2f7" opacity="0.84"/>
+      <rect x="168" y="40" width="26" height="22" rx="4" fill="#7aa2f7" opacity="0.89"/>
+      <rect x="198" y="40" width="26" height="22" rx="4" fill="#7aa2f7" opacity="0.95"/>
+      <text class="mono" x="18" y="88">deque</text>
+      <rect x="18" y="96" width="26" height="22" rx="4" fill="#bb9af7" opacity="0.61"/>
+      <rect x="48" y="96" width="26" height="22" rx="4" fill="#bb9af7" opacity="0.66"/>
+      <rect x="78" y="96" width="26" height="22" rx="4" fill="#bb9af7" opacity="0.72"/>
+      <rect x="108" y="96" width="26" height="22" rx="4" fill="#bb9af7" opacity="0.78"/>
+      <rect x="138" y="96" width="26" height="22" rx="4" fill="#bb9af7" opacity="0.84"/>
+      <rect x="168" y="96" width="26" height="22" rx="4" fill="#bb9af7" opacity="0.89"/>
+      <rect x="198" y="96" width="26" height="22" rx="4" fill="#bb9af7" opacity="0.95"/>
+      <text class="mono" x="18" y="144">map</text>
+      <rect x="18" y="152" width="26" height="22" rx="4" fill="#f7768e" opacity="0.63"/>
+      <rect x="48" y="152" width="26" height="22" rx="4" fill="#f7768e" opacity="0.71"/>
+      <rect x="78" y="152" width="26" height="22" rx="4" fill="#f7768e" opacity="0.79"/>
+      <rect x="108" y="152" width="26" height="22" rx="4" fill="#f7768e" opacity="0.87"/>
+      <rect x="138" y="152" width="26" height="22" rx="4" fill="#f7768e" opacity="0.95"/>
+      <text class="mono" x="18" y="206">stack</text>
+      <rect x="190" y="142" width="40" height="14" rx="3" fill="#2ac3de" opacity=".55"/>
+      <rect x="190" y="160" width="40" height="14" rx="3" fill="#2ac3de" opacity=".7"/>
+      <rect x="190" y="178" width="40" height="14" rx="3" fill="#2ac3de" opacity=".85"/>
+      <rect x="190" y="196" width="40" height="14" rx="3" fill="#2ac3de"/>
+      <text class="code" x="18" y="230"><tspan class="cm">// Ford-Johnson · RPN · BTC</tspan></text>
+    </g>
+  </g>
+</svg>

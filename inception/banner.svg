@@ -1,0 +1,79 @@
+<!-- assets/banner.svg | Inception -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+  <title id="t">Inception — Docker · NGINX · WordPress · MariaDB</title>
+  <desc id="d">Banner oscuro con título a la izquierda y a la derecha una máquina virtual con la red de contenedores Docker del proyecto.</desc>
+
+  <!-- ===== Defs & estilos ===== -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#15161e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#2ac3de" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#1a1b27" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#70a5fd"/>
+    </marker>
+    <marker id="tri" markerWidth="14" markerHeight="14" refX="11" refY="6" orient="auto">
+      <path d="M0,0 L11,6 L0,12 z" fill="#15161e" stroke="#70a5fd" stroke-width="1.5"/>
+    </marker>
+    <style>
+      .title{font:700 56px/1.1 Inter,Segoe UI,Roboto,Arial,sans-serif;fill:#70a5fd}
+      .tag{font:500 20px/1.4 Inter,Segoe UI,Roboto,Arial,sans-serif;fill:#c0caf5}
+      .mono{font:600 14px/1.35 "JetBrains Mono","Fira Code",Menlo,Consolas,monospace;fill:#c0caf5}
+      .code{font:500 13px/1.35 "JetBrains Mono","Fira Code",Menlo,Consolas,monospace;fill:#c0caf5}
+      .kw{fill:#bb9af7} .ty{fill:#7aa2f7} .st{fill:#9ece6a} .cm{fill:#565f89} .pk{fill:#f7768e}
+      .panel{fill:#0b1020;stroke:#70a5fd;stroke-opacity:.35}
+      .box{fill:#111827;stroke:#7aa2f7;stroke-opacity:.7}
+      .link{stroke:#70a5fd;stroke-width:2;opacity:.85;fill:none}
+    </style>
+  </defs>
+
+  <!-- ===== Fondo ===== -->
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+
+  <!-- ===== Texto izquierdo ===== -->
+  <g transform="translate(64,112)">
+    <text class="title">Inception</text>
+    <text class="tag" y="48">Docker · Docker Compose · Debian 12 · TLS</text>
+    <text class="tag" y="78">NGINX · WordPress · MariaDB · Redis · FTP · Adminer</text>
+  </g>
+
+  <!-- ===== Composición derecha: VM + red docker ===== -->
+  <g transform="translate(720,40)">
+    <rect class="panel" x="0" y="0" width="520" height="270" rx="10"/>
+    <text class="mono" x="0" y="-6">VM · Debian 12 · docker compose</text>
+    <rect x="14" y="14" width="492" height="242" rx="8" fill="none" stroke="#2ac3de" stroke-opacity=".45" stroke-dasharray="6 5"/>
+    <text class="code" x="26" y="36" style="fill:#2ac3de">inception network</text>
+
+    <!-- 443 entrada -->
+    <text class="code" x="26" y="112" style="fill:#f7768e">:443</text>
+    <text class="code" x="26" y="94" style="fill:#7f87b2">TLS</text>
+    <path class="link" d="M70 108 H96" marker-end="url(#arrow)"/>
+      <rect class="box" x="96" y="86" width="100" height="42" rx="8"/>
+      <text class="mono" x="146.0" y="112.0" text-anchor="middle" style="fill:#70a5fd">nginx</text>
+      <rect class="box" x="240" y="86" width="110" height="42" rx="8"/>
+      <text class="mono" x="295.0" y="112.0" text-anchor="middle" style="fill:#bb9af7">wordpress</text>
+      <rect class="box" x="406" y="86" width="88" height="42" rx="8"/>
+      <text class="mono" x="450.0" y="112.0" text-anchor="middle" style="fill:#f7768e">mariadb</text>
+    <path class="link" d="M196 107 H236" marker-end="url(#arrow)"/>
+    <path class="link" d="M350 107 H402" marker-end="url(#arrow)"/>
+    <text class="code" x="216" y="98" text-anchor="middle" style="fill:#7f87b2">9000</text>
+    <text class="code" x="376" y="98" text-anchor="middle" style="fill:#7f87b2">3306</text>
+      <rect class="box" x="30" y="168" width="85" height="34" rx="8"/>
+      <text class="mono" x="72.5" y="190.0" text-anchor="middle" style="fill:#f7768e">redis</text>
+      <rect class="box" x="125" y="168" width="85" height="34" rx="8"/>
+      <text class="mono" x="167.5" y="190.0" text-anchor="middle" style="fill:#7aa2f7">adminer</text>
+      <rect class="box" x="220" y="168" width="85" height="34" rx="8"/>
+      <text class="mono" x="262.5" y="190.0" text-anchor="middle" style="fill:#bb9af7">ftp</text>
+      <rect class="box" x="315" y="168" width="85" height="34" rx="8"/>
+      <text class="mono" x="357.5" y="190.0" text-anchor="middle" style="fill:#2ac3de">static</text>
+      <rect class="box" x="410" y="168" width="85" height="34" rx="8"/>
+      <text class="mono" x="452.5" y="190.0" text-anchor="middle" style="fill:#9ece6a">backup</text>
+    <text class="code" x="30" y="158" style="fill:#7f87b2">bonus</text>
+    <text class="code" x="30" y="232" style="fill:#565f89">volumes → /home/fgalvez-/data · secrets → /run/secrets</text>
+  </g>
+</svg>

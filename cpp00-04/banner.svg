@@ -1,0 +1,79 @@
+<!-- assets/banner.svg | CPP 00–04 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+  <title id="t">CPP 00–04 — Clases · Herencia · Polimorfismo</title>
+  <desc id="d">Banner oscuro con título a la izquierda y a la derecha un diagrama de herencia Animal/Dog/Cat y una clase en forma canónica.</desc>
+
+  <!-- ===== Defs & estilos ===== -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#15161e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#1a1b27" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#70a5fd"/>
+    </marker>
+    <marker id="tri" markerWidth="14" markerHeight="14" refX="11" refY="6" orient="auto">
+      <path d="M0,0 L11,6 L0,12 z" fill="#15161e" stroke="#70a5fd" stroke-width="1.5"/>
+    </marker>
+    <style>
+      .title{font:700 56px/1.1 Inter,Segoe UI,Roboto,Arial,sans-serif;fill:#70a5fd}
+      .tag{font:500 20px/1.4 Inter,Segoe UI,Roboto,Arial,sans-serif;fill:#c0caf5}
+      .mono{font:600 14px/1.35 "JetBrains Mono","Fira Code",Menlo,Consolas,monospace;fill:#c0caf5}
+      .code{font:500 13px/1.35 "JetBrains Mono","Fira Code",Menlo,Consolas,monospace;fill:#c0caf5}
+      .kw{fill:#bb9af7} .ty{fill:#7aa2f7} .st{fill:#9ece6a} .cm{fill:#565f89} .pk{fill:#f7768e}
+      .panel{fill:#0b1020;stroke:#70a5fd;stroke-opacity:.35}
+      .box{fill:#111827;stroke:#7aa2f7;stroke-opacity:.7}
+      .link{stroke:#70a5fd;stroke-width:2;opacity:.85;fill:none}
+    </style>
+  </defs>
+
+  <!-- ===== Fondo ===== -->
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+
+  <!-- ===== Texto izquierdo ===== -->
+  <g transform="translate(64,112)">
+    <text class="title">CPP 00–04</text>
+    <text class="tag" y="48">Clases · Constructores · Sobrecarga de operadores</text>
+    <text class="tag" y="78">Herencia · Polimorfismo · Clases abstractas · C++98</text>
+  </g>
+
+  <!-- ===== Composición derecha: herencia + código ===== -->
+  <g transform="translate(720,44)">
+    <!-- Diagrama de clases (240x220) -->
+    <g>
+      <rect class="panel" x="0" y="0" width="240" height="250" rx="10"/>
+      <text class="mono" x="0" y="-8">class diagram</text>
+      <rect class="box" x="70" y="22" width="100" height="40" rx="8"/>
+      <text class="mono" x="120.0" y="47.0" text-anchor="middle" style="fill:#70a5fd">Animal</text>
+      <rect class="box" x="14" y="172" width="96" height="40" rx="8"/>
+      <text class="mono" x="62.0" y="197.0" text-anchor="middle" style="fill:#bb9af7">Dog</text>
+      <rect class="box" x="130" y="172" width="96" height="40" rx="8"/>
+      <text class="mono" x="178.0" y="197.0" text-anchor="middle" style="fill:#bb9af7">Cat</text>
+      <path class="link" d="M62 172 V120 H120 V64" marker-end="url(#tri)"/>
+      <path class="link" d="M178 172 V120 H120"/>
+      <text class="code" x="142" y="88"><tspan class="kw">virtual</tspan></text>
+      <text class="code" x="142" y="104">makeSound()</text>
+    </g>
+
+    <!-- Código (260x250) -->
+    <g transform="translate(260,0)">
+      <rect class="panel" x="0" y="0" width="260" height="250" rx="10"/>
+      <text class="mono" x="0" y="-8">Fixed.hpp</text>
+      <text class="code" x="16" y="34"><tspan class="kw">class</tspan> <tspan class="ty">Fixed</tspan> {</text>
+      <text class="code" x="16" y="56"><tspan class="kw">private</tspan>:</text>
+      <text class="code" x="32" y="78"><tspan class="ty">int</tspan> _raw;</text>
+      <text class="code" x="32" y="100"><tspan class="kw">static const</tspan> <tspan class="ty">int</tspan> _bits = <tspan class="pk">8</tspan>;</text>
+      <text class="code" x="16" y="122"><tspan class="kw">public</tspan>:</text>
+      <text class="code" x="32" y="144"><tspan class="ty">Fixed</tspan>();</text>
+      <text class="code" x="32" y="166"><tspan class="ty">Fixed</tspan>(<tspan class="kw">const</tspan> <tspan class="ty">Fixed</tspan>&amp;);</text>
+      <text class="code" x="32" y="188"><tspan class="ty">Fixed</tspan>&amp; <tspan class="kw">operator</tspan>=(...);</text>
+      <text class="code" x="32" y="210">~<tspan class="ty">Fixed</tspan>();</text>
+      <text class="code" x="16" y="232">};  <tspan class="cm">// forma canónica</tspan></text>
+    </g>
+  </g>
+</svg>
